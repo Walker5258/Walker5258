@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" role="img" aria-labelledby="heroTitle">
-  <title id="heroTitle">Walker — 遇到问题就造点小工具，顺便探索具身智能。</title>
+  <title id="heroTitle">Haruka — 遇到问题就造点小工具，顺便探索具身智能。</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FCFDFD"/>
@@ -18,7 +18,6 @@
     </radialGradient>
     <style>
       .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
       .eyebrow { animation: fade .5s ease-out both; }
       .name { animation: rise .6s cubic-bezier(.2,.7,.3,1) both; }
       .badge { animation: fade .6s ease-out both; animation-delay: .12s; }
@@ -68,10 +67,10 @@
   <g class="s2" transform="translate(744 60) scale(.44)"><path d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5 Z" fill="#6BA0AB"/></g>
   <g class="s3" transform="translate(808 124) scale(.36)"><path d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5 Z" fill="#D5A874"/></g>
 
-  <text class="mono eyebrow" x="56" y="38" font-size="12" fill="#7D8590" letter-spacing=".8">GITHUB // @Walker5258</text>
-  <text class="f name" x="56" y="80" font-size="30" font-weight="700" fill="#23272E" letter-spacing=".5">Walker</text>
+  <text class="f eyebrow" x="56" y="38" font-size="13.5" fill="#82796E" letter-spacing=".5">你好，我是</text>
+  <text class="f name" x="56" y="80" font-size="32" font-weight="700" fill="#23272E" letter-spacing=".6">Haruka</text>
 
-  <g class="badge" transform="translate(174 58)">
+  <g class="badge" transform="translate(184 58)">
     <rect x="0" y="0" width="188" height="24" rx="12" fill="#EEF4F5" stroke="#D2E3E6"/>
     <text class="f" x="94" y="16" text-anchor="middle" font-size="11.5" fill="#46737D">在读大学生 · Embodied AI</text>
   </g>
@@ -82,5 +81,5 @@
     <rect class="caret" x="343" y="108" width="1.8" height="16.5" fill="#C7925B"/>
   </g>
 
-  <text class="f pillars" x="56" y="168" font-size="12.5" fill="#8C857B" letter-spacing=".6">日常主线：问题驱动造轮子 · 死磕具身智能 · 祝有缘人头发繁茂</text>
+  <text class="f pillars" x="56" y="168" font-size="12.5" fill="#8C857B" letter-spacing="1">人生三大主线：身体健康 · 提高认知 · 陪伴家人</text>
 </svg>
