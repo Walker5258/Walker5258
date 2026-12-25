@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg" />
-    <img src="./profile/hero-light.svg" width="100%" alt="Walker · Side — 遇到问题就造点小工具，顺便探索具身智能。" />
+    <img src="./profile/hero-light.svg" width="100%" alt="Walker — 遇到问题就造点小工具，顺便探索具身智能。" />
   </picture>
 </p>
 
@@ -13,7 +13,7 @@
 
 ## 关于我
 
-平时叫我 <strong>Walker</strong> 或 <strong>Side</strong> 就好，在读大学生一枚，标准的 <strong>「问题驱动型」</strong> 野生开发者。
+平时叫我 <strong>Walker</strong> 就好，在读大学生一枚，标准的 <strong>「问题驱动型」</strong> 野生开发者。
 
 很少为了凑代码而写项目，往往是在日常学习或生活里被某个具体的麻烦绊了一下，才会冒出“干脆自己搓个工具解决它”的念头。所以翻看我的仓库，大多是一些接地气的<strong>日常小项目和顺手小工具</strong>——未必宏大精致，但每一个都实实在在地替我解决过眼前的痛点。
 
