@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="205" viewBox="0 0 860 205" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">side · 遇到问题就造点小工具，顺便探索具身智能。</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCFDFD"/>
+      <stop offset="0.55" stop-color="#FAF8F3"/>
+      <stop offset="1" stop-color="#F3F6FA"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F5DEC0" stop-opacity="0.82"/>
+      <stop offset="0.55" stop-color="#F7E8D2" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FAF2E4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#C7E6E8" stop-opacity="0.78"/>
+      <stop offset="0.6" stop-color="#DCEFF1" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#EEF7F8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .eyebrow { animation: fade .7s ease-out both; }
+      .name { animation: rise .85s cubic-bezier(.2,.7,.3,1) both; }
+      .badge { animation: fade .85s ease-out both; animation-delay: .35s; }
+      .char { animation: fade .18s ease-out both; }
+      .line { animation: sweep .75s ease-out both; animation-delay: 1.65s; }
+      .pillars { animation: fade .9s ease-out both; animation-delay: 1.95s; }
+      .caret { opacity: 0; animation: blink 1.05s steps(1, end) infinite; animation-delay: 1.65s; }
+      .b1 { animation: driftA 11s ease-in-out infinite alternate; }
+      .b2 { animation: driftB 13s ease-in-out infinite alternate; }
+      .bot { animation: floatBot 6s ease-in-out infinite alternate; }
+      .pulse { animation: pulseNode 2.8s ease-in-out infinite; }
+      .s1 { animation: twinkle 3.4s ease-in-out infinite; animation-delay: .4s; }
+      .s2 { animation: twinkle 4.2s ease-in-out infinite; animation-delay: 1.5s; }
+      .s3 { animation: twinkle 3.8s ease-in-out infinite; animation-delay: 2.3s; }
+      @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+      @keyframes rise { from { opacity: 0; transform: translateY(7px) } to { opacity: 1; transform: translateY(0) } }
+      @keyframes sweep { from { width: 0 } to { width: 350px } }
+      @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+      @keyframes driftA { from { transform: translate(0, 0) } to { transform: translate(-14px, 10px) } }
+      @keyframes driftB { from { transform: translate(0, 0) } to { transform: translate(12px, -12px) } }
+      @keyframes floatBot { from { transform: translateY(0) } to { transform: translateY(-5px) } }
+      @keyframes pulseNode { 0%, 100% { opacity: .45 } 50% { opacity: .95 } }
+      @keyframes twinkle { 0%, 100% { opacity: .28 } 50% { opacity: .88 } }
+      @media (prefers-reduced-motion: reduce) {
+        .eyebrow, .name, .badge, .char, .line, .pillars, .caret, .b1, .b2, .bot, .pulse, .s1, .s2, .s3 { animation: none; }
+        .caret { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="204" rx="18" fill="url(#bg)" stroke="#E3E6EC"/>
+  <g class="b1"><circle cx="676" cy="48" r="148" fill="url(#warm)"/></g>
+  <g class="b2"><circle cx="792" cy="172" r="138" fill="url(#teal)"/></g>
+
+  <g class="bot" opacity="0.72">
+    <path d="M676 142 L714 102 L758 114 L788 78" fill="none" stroke="#8FAEB5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+    <path d="M676 142 L714 102 L758 114" fill="none" stroke="#C79C6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <rect x="664" y="142" width="24" height="5" rx="2.5" fill="#B9956B" opacity="0.6"/>
+    <circle cx="676" cy="142" r="4.5" fill="#FFFDF9" stroke="#B9956B" stroke-width="2"/>
+    <circle cx="714" cy="102" r="4.5" fill="#FFFDF9" stroke="#6E99A3" stroke-width="2"/>
+    <circle cx="758" cy="114" r="4" fill="#FFFDF9" stroke="#6E99A3" stroke-width="2"/>
+    <circle class="pulse" cx="788" cy="78" r="5.5" fill="#5A939E"/>
+    <path d="M783 71 L791 68 M795 83 L798 75" stroke="#5A939E" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <g class="s1" transform="translate(652 72) scale(.72)"><path d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5 Z" fill="#D5A874"/></g>
+  <g class="s2" transform="translate(744 64) scale(.44)"><path d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5 Z" fill="#6BA0AB"/></g>
+  <g class="s3" transform="translate(808 128) scale(.36)"><path d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5 Z" fill="#D5A874"/></g>
+
+  <text class="f eyebrow" x="64" y="36" font-size="13.5" fill="#82796E" letter-spacing=".6">你好，我是</text>
+  <text class="f name" x="64" y="89" font-size="48" font-weight="800" fill="#23272E" letter-spacing=".8">side</text>
+
+  <g class="badge" transform="translate(178 65)">
+    <rect x="0" y="0" width="194" height="24" rx="12" fill="#EEF4F5" stroke="#D2E3E6"/>
+    <text class="mono" x="12" y="16" font-size="11.5" fill="#46737D">Student · Embodied AI</text>
+  </g>
+
+  <g transform="translate(64 0)">
+    <text class="f" x="0" y="131" font-size="17" fill="#4B4F56" textLength="350" lengthAdjust="spacing"><tspan class="char" style="animation-delay:.50s">遇</tspan><tspan class="char" style="animation-delay:.555s">到</tspan><tspan class="char" style="animation-delay:.61s">问</tspan><tspan class="char" style="animation-delay:.665s">题</tspan><tspan class="char" style="animation-delay:.72s">就</tspan><tspan class="char" style="animation-delay:.775s">造</tspan><tspan class="char" style="animation-delay:.83s">点</tspan><tspan class="char" style="animation-delay:.885s">小</tspan><tspan class="char" style="animation-delay:.94s">工</tspan><tspan class="char" style="animation-delay:.995s">具</tspan><tspan class="char" style="animation-delay:1.05s">，</tspan><tspan class="char" style="animation-delay:1.105s">顺</tspan><tspan class="char" style="animation-delay:1.16s">便</tspan><tspan class="char" style="animation-delay:1.215s">探</tspan><tspan class="char" style="animation-delay:1.27s">索</tspan><tspan class="char" style="animation-delay:1.325s">具</tspan><tspan class="char" style="animation-delay:1.38s">身</tspan><tspan class="char" style="animation-delay:1.435s">智</tspan><tspan class="char" style="animation-delay:1.49s">能</tspan><tspan class="char" style="animation-delay:1.545s">。</tspan></text>
+    <rect class="line" x="0" y="143" width="350" height="1.6" fill="#5A939E" opacity=".55"/>
+    <rect class="caret" x="353" y="115" width="1.8" height="17" fill="#C7925B"/>
+  </g>
+
+  <text class="f pillars" x="64" y="176" font-size="12.5" fill="#8C857B" letter-spacing=".8">主线任务：问题驱动造轮子 · 死磕具身智能 · 祝有缘人头发繁茂</text>
+</svg>
